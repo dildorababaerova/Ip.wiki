@@ -1,5 +1,6 @@
 ## ipconfig 
-on Windows-käyttöjärjestelmän komentorivityökalu, joka näyttää tietoja tietokoneen
+
+ipconfig on Windows-käyttöjärjestelmän komentorivityökalu, joka näyttää tietoja tietokoneen
 verkkoliitännöistä. Komento tulostaa tietoja verkkoliitännöistä, kuten IP-osoitteista, aliverkoista,
 oletusyhdyskäytävästä ja DNS-palvelimista.
 Nähdäksesi tietoja verkkoliitännöistä, avaa komentorivi ja kirjoita seuraava komento:
